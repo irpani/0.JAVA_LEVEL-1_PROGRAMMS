@@ -13,10 +13,12 @@ public class ChatAtExample {
 		char ch2 = str.charAt(5);
 		char ch3 = str.charAt(11);
 		char ch4 = str.charAt(20);
+		char ch5=str.charAt(15);
 		System.out.println("Character at 0 index is: " + ch1);
 		System.out.println("Character at 5th index is: " + ch2);
 		System.out.println("Character at 11th index is: " + ch3);
 		System.out.println("Character at 20th index is: " + ch4);
+		System.out.println("Character at 15th index is: " + ch5);
 	}
 
 	// IndexOutOfBoundsException - if the index argument is negative or not less
